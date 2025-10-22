@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <h1>⚡ Dashboard</h1>
+            <div class="controls">
+                <button id="add-todo-btn" class="btn btn-primary">Добавить виджет ToDo</button>
+                <button id="add-quote-btn" class="btn btn-secondary">Добавить виджет Quote</button>
+                <button id="clear-all-btn" class="btn btn-danger">Стереть все виджеты</button>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <div id="dashboard" class="dashboard"></div>
+            
+            <div class="empty-state" id="empty-state">
+                <h2>Доска пуста</h2>
+                <p>Добавь виджеты для начала</p>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
